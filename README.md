@@ -15,9 +15,16 @@ Second-year Bachelor of Information Technology (Cyber Security) student at ICMS,
 
 | Role fit | Public proof | How I work |
 |---|---|---|
-| Service desk, IT support, or junior cyber internship | A local alert triage lab, a URL risk checker, a Flask notes app, and earlier Python projects | Scope the work, write down what happened and the next step, keep secrets out of the repo |
+| Service desk, IT support, or junior cyber internship | A connection-log tracker, an alert triage lab, a URL risk checker, and a Flask notes app | Scope the work, write down what happened and the next step, keep secrets out of the repo |
 
 ## Selected work
+
+### Local connection-log tracker
+Python
+
+Reads a CSV of invented connection rows and counts repeats by source. Repeated denies to port 22, and denies across ports 22, 23, 445, and 3389, are flagged for review first. It does not listen on the network or store attack data. A deny is a blocked connection, not proof of a break-in.
+
+[Repository](https://github.com/BRady609-coder/connection-log-tracker)
 
 ### Local alert triage lab
 Python
@@ -66,7 +73,7 @@ Windows troubleshooting and user support from Certificate III. Microsoft 365: Ou
 
 Python · SQL · C++ · Flask · SQLite · HTML · GitHub · Docker basics · Linux basics
 
-Networking coursework covers TCP/IP and IPv4. Security study covers network security, security operations, governance and risk, digital forensics, and secure coding. The triage lab, the URL checker, and the notes app are the projects I can walk through line by line.
+Networking coursework covers TCP/IP and IPv4. Security study covers network security, security operations, governance and risk, digital forensics, and secure coding. The connection-log tracker, the triage lab, the URL checker, and the notes app are the projects I can walk through line by line.
 
 ## Education
 
