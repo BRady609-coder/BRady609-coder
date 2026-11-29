@@ -72,7 +72,7 @@ Busy service, procedures, and clear communication with a team. Useful for showin
 
 ## Stats
 
-These cards use your real GitHub numbers. They stay at zero until this account has public commits. That is expected.
+
 
 ![Brady's GitHub stats](https://github-readme-stats.vercel.app/api?username=BRady609-coder&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
