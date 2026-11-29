@@ -1,4 +1,4 @@
-## Hi there 👋
+![Brady Watts](./banner.png)
 
 <!--
 **BRady609-coder/BRady609-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
