@@ -1,13 +1,13 @@
 ![Brady Watts](./banner.png)
 # Brady Watts
 
-**IT student · Cyber Security · Seeking an internship or entry-level IT role**
+**IT student · Cyber Security · Seeking a service desk or entry-level IT role**
 
 Manly, NSW
 
 [Portfolio](https://brady609-coder.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/brady-watts-739b74410) · bradywatts014@gmail.com
 
-Second-year Bachelor of Information Technology (Cyber Security) student at ICMS. I build small Python projects and keep a local security lab on my own PC. Looking for an internship where I can learn in a team and keep shipping careful, practical work.
+Second-year Bachelor of Information Technology (Cyber Security) student at ICMS, with a Certificate III in Information Technology. I use Microsoft 365 day to day and build small Python projects on my own PC. Looking for a service desk or entry-level IT role where I can learn in a team.
 
 ---
 
@@ -15,9 +15,16 @@ Second-year Bachelor of Information Technology (Cyber Security) student at ICMS.
 
 | Role fit | Public proof | How I work |
 |---|---|---|
-| IT support, junior cyber, or secure-coding internship | A local URL risk checker, lab notes, a Flask notes app, and earlier Python projects | Scope the work, write down the impact, keep secrets out of the repo |
+| Service desk, IT support, or junior cyber internship | A local alert triage lab, a URL risk checker, a Flask notes app, and earlier Python projects | Scope the work, write down what happened and the next step, keep secrets out of the repo |
 
 ## Selected work
+
+### Local alert triage lab
+Python
+
+Reads a CSV of invented security events and sorts them by severity. A new admin account, a success after repeated failures, a quarantined file, and a private-file read are reviewed first. It does not connect to a network or read another computer's logs. A level is a sorting rule, not proof of an attack.
+
+[Repository](https://github.com/BRady609-coder/alert-triage-lab)
 
 ### Local URL risk checker
 Python
@@ -55,9 +62,11 @@ GitHub Pages
 
 ## Skills I can talk about
 
+Windows troubleshooting and user support from Certificate III. Microsoft 365: Outlook, Teams, Word, Excel, OneDrive, and SharePoint.
+
 Python · SQL · C++ · Flask · SQLite · HTML · GitHub · Docker basics · Linux basics
 
-Security foundations from study: network security, security operations, governance and risk, digital forensics, and secure coding. The notes app and the URL checker are the projects I can walk through line by line.
+Networking coursework covers TCP/IP and IPv4. Security study covers network security, security operations, governance and risk, digital forensics, and secure coding. The triage lab, the URL checker, and the notes app are the projects I can walk through line by line.
 
 ## Education
 
@@ -85,4 +94,4 @@ Busy service, procedures, and clear communication with a team. Useful for showin
 
 ---
 
-Open to internship and entry-level IT roles in Sydney and the Northern Beaches.
+Open to service desk and entry-level IT roles in Sydney and the Northern Beaches.
